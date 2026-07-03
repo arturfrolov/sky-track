@@ -1,8 +1,8 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import './index.css'
-import { Home } from './Home.tsx'
-import { BrowserRouter, Routes, Route } from "react-router";
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import './index.css';
+import { BrowserRouter, Route, Routes } from 'react-router';
+import { Home } from './screens/home/Home.tsx';
 
 
 createRoot(document.getElementById('root')!).render(
@@ -12,5 +12,5 @@ createRoot(document.getElementById('root')!).render(
         <Route path="/" element={<Home />} />
       </Routes>
     </BrowserRouter>
-  </StrictMode>
-)
+  </StrictMode>,
+);
